@@ -1664,7 +1664,7 @@ var bgmEl = null;
 function bgmInit(){
   try { bgmEl = document.getElementById('bgm'); } catch (e) { bgmEl = null; }
   if (!bgmEl) return;
-  try { bgmEl.loop = true; bgmEl.volume = SET.vol; } catch (e) {}
+  try { bgmEl.loop = false; bgmEl.volume = SET.vol; } catch (e) {}
 }
 function bgmApply(){
   if (!bgmEl) return;
