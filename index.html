@@ -622,7 +622,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <button class="tbtn" id="titleHelp" type="button">도움말</button>
       <button class="tbtn" id="titleSettings" type="button">설정</button>
     </div>
-    <div class="tnote">5등급(일반~극의) 랜덤 · 21종 유닛 · 공격 타입 상성 · 뽑기·AD/AP 업글·교환 도박<br>60웨이브 방어 후 무한 모드</div>
+    <div class="tnote">5등급(일반~극의) 랜덤 · 22종 유닛 · 공격 타입 × 크기 상성<br>뽑기·AD/AP 업글·전설 교환·보스 선택권 · 60웨이브 후 무한 모드</div>
   </div>
 </div>
 
@@ -3365,7 +3365,7 @@ function update(dt){
     if (sq.type === 'brock'){
       var bx = stt.x + Math.cos(stt.ang) * 70, by = stt.y + Math.sin(stt.ang) * 70;
       var s2 = stt.stat || calcStat(stt);
-      explodeAoe(stt, bx, by, { splash: s2.splash * 1.2, dmg: s2.dmg * 1.6, critC: s2.critC, critM: s2.critM, armorPen: s2.armorPen, mrPen: 0, bossBonus: s2.bossBonus, burnDps: 0, slowDur: 0, slow: 0, healRed: s2.healRed }, { stun: 1.2, knock: 0.9, dmgMul: 1.5 });
+      explodeAoe(stt, bx, by, { splash: s2.splash * 1.2, dmg: s2.dmg * 1.6, critC: s2.critC, critM: s2.critM, armorPen: s2.armorPen, mrPen: 0, bossBonus: s2.bossBonus, atkType: s2.atkType, burnDps: 0, slowDur: 0, slow: 0, healRed: s2.healRed }, { stun: 1.2, knock: 0.9, dmgMul: 1.5 });
       S.shake = Math.max(S.shake, 4);
       mobileShake(4);
     } else if (sq.type === 'meteor'){
